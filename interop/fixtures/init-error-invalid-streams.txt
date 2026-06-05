@@ -1,0 +1,4 @@
+Frame-Type: culpeo.init-error
+Content-Type: application/json
+
+{"code":"invalid-streams","message":"Stream declaration missing required field: offset_type"}

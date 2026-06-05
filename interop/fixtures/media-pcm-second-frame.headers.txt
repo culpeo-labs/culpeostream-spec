@@ -1,0 +1,4 @@
+Stream-Id: s1
+Offset: 160
+Content-Type: audio/pcm;rate=16000;channels=1;bits=16
+

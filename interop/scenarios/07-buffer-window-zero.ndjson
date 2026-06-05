@@ -1,0 +1,3 @@
+{"step":1,"description":"Client opens session with buffer_window=0 (no resumption support)","direction":"client","transport":"text","fixture":"init-no-buffer"}
+{"step":2,"description":"Server acknowledges; no resume_offset fields are meaningful","direction":"server","transport":"text","fixture":"init-ack-fresh","note":"Server must not advertise buffering; buffer_window=0 means resumption is disabled"}
+{"step":3,"description":"Client closes","direction":"client","transport":"text","fixture":"close-normal"}

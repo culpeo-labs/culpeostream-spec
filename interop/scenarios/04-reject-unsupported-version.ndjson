@@ -1,0 +1,2 @@
+{"step":1,"description":"Client sends init with unsupported version field (0.1)","direction":"client","transport":"text","fixture":"init-fresh","override":{"body":{"version":"0.1","buffer_window":30,"streams":[{"content_type":"audio/pcm;rate=16000;channels=1;bits=16","type":"input","offset_type":"time"}]}}}
+{"step":2,"description":"Server rejects with unsupported-version error and closes","direction":"server","transport":"text","fixture":"init-error-unsupported-version"}

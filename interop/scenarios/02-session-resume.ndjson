@@ -1,0 +1,5 @@
+{"step":1,"description":"Client reconnects and requests session resumption with per-stream offsets","direction":"client","transport":"text","fixture":"init-resume"}
+{"step":2,"description":"Server confirms resumed session with server-side confirmed offsets","direction":"server","transport":"text","fixture":"init-ack-resume"}
+{"step":3,"description":"Client continues PCM stream from resume offset","direction":"client","transport":"binary","fixture":"media-pcm-first-frame"}
+{"step":4,"description":"Server sends stream-end event on output stream","direction":"server","transport":"text","fixture":"event-stream-end"}
+{"step":5,"description":"Client closes normally","direction":"client","transport":"text","fixture":"close-normal"}

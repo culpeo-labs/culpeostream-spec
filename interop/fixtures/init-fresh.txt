@@ -1,0 +1,4 @@
+Frame-Type: culpeo.init
+Content-Type: application/json
+
+{"version":"0.3","buffer_window":30,"streams":[{"content_type":"audio/pcm;rate=16000;channels=1;bits=16","type":"input","purpose":"user-voice","offset_type":"time"},{"content_type":"audio/opus","type":"output","purpose":"assistant-voice","offset_type":"message"},{"content_type":"application/json","type":"duplex","purpose":"events","offset_type":"message"}]}

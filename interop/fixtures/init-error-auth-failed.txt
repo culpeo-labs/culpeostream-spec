@@ -1,0 +1,4 @@
+Frame-Type: culpeo.init-error
+Content-Type: application/json
+
+{"code":"auth-failed","message":"Token signature verification failed"}

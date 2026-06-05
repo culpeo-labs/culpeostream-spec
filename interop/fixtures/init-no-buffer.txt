@@ -1,0 +1,4 @@
+Frame-Type: culpeo.init
+Content-Type: application/json
+
+{"version":"0.3","buffer_window":0,"streams":[{"content_type":"audio/pcm;rate=16000;channels=1;bits=16","type":"input","offset_type":"time"}]}

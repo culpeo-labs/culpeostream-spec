@@ -1,0 +1,4 @@
+Frame-Type: culpeo.init-error
+Content-Type: application/json
+
+{"code":"unsupported-version","message":"Server supports version 0.3; client requested 0.1"}

@@ -1,0 +1,4 @@
+Frame-Type: culpeo.close
+Content-Type: application/json
+
+{"code":"normal"}

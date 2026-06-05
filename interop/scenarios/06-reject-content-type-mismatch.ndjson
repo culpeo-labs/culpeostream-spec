@@ -1,0 +1,4 @@
+{"step":1,"description":"Client opens fresh session (stream s1 is PCM)","direction":"client","transport":"text","fixture":"init-fresh"}
+{"step":2,"description":"Server acknowledges","direction":"server","transport":"text","fixture":"init-ack-fresh"}
+{"step":3,"description":"Client sends a frame on s1 with Content-Type audio/opus — mismatches stream declaration","direction":"client","transport":"binary","fixture":"media-opus-first-frame","override":{"headers":{"Stream-Id":"s1","Offset":"0"}}}
+{"step":4,"description":"Server detects content-type mismatch and closes with protocol-error","direction":"server","transport":"text","fixture":"close-content-type-mismatch"}

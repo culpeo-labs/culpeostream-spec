@@ -1,0 +1,4 @@
+Frame-Type: culpeo.event
+Content-Type: application/json
+
+{"event":"culpeo.stream-end","stream_id":"s2"}

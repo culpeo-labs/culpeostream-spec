@@ -1,0 +1,6 @@
+{"step":1,"description":"Client opens a fresh session","direction":"client","transport":"text","fixture":"init-fresh"}
+{"step":2,"description":"Server acknowledges and assigns session_id and stream IDs","direction":"server","transport":"text","fixture":"init-ack-fresh"}
+{"step":3,"description":"Client sends first PCM audio frame (offset=0)","direction":"client","transport":"binary","fixture":"media-pcm-first-frame"}
+{"step":4,"description":"Client sends second PCM audio frame (offset=160)","direction":"client","transport":"binary","fixture":"media-pcm-second-frame"}
+{"step":5,"description":"Server sends a partial transcript event","direction":"server","transport":"text","fixture":"event-app"}
+{"step":6,"description":"Client closes normally","direction":"client","transport":"text","fixture":"close-normal"}

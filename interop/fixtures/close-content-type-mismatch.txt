@@ -1,0 +1,4 @@
+Frame-Type: culpeo.close
+Content-Type: application/json
+
+{"code":"protocol-error","message":"Media frame Content-Type audio/opus does not match declared stream content_type audio/pcm;rate=16000;channels=1;bits=16"}

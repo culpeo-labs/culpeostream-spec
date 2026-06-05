@@ -1,0 +1,5 @@
+{"step":1,"description":"Client opens fresh session","direction":"client","transport":"text","fixture":"init-fresh"}
+{"step":2,"description":"Server acknowledges","direction":"server","transport":"text","fixture":"init-ack-fresh"}
+{"step":3,"description":"Client sends first PCM frame at offset 0","direction":"client","transport":"binary","fixture":"media-pcm-first-frame"}
+{"step":4,"description":"Client skips offset 160 and sends frame at offset 320 — gap is a protocol error","direction":"client","transport":"binary","fixture":"media-pcm-second-frame","override":{"headers":{"Offset":"320"}}}
+{"step":5,"description":"Server detects offset gap and closes with protocol-error","direction":"server","transport":"text","fixture":"close-protocol-error"}

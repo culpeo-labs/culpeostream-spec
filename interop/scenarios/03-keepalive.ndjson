@@ -1,0 +1,5 @@
+{"step":1,"description":"Client opens fresh session","direction":"client","transport":"text","fixture":"init-fresh"}
+{"step":2,"description":"Server acknowledges","direction":"server","transport":"text","fixture":"init-ack-fresh"}
+{"step":3,"description":"Client sends ping","direction":"client","transport":"text","fixture":"ping"}
+{"step":4,"description":"Server responds with pong including server_timestamp","direction":"server","transport":"text","fixture":"pong"}
+{"step":5,"description":"Client closes","direction":"client","transport":"text","fixture":"close-normal"}

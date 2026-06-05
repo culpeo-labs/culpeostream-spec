@@ -1,0 +1,4 @@
+Frame-Type: culpeo.init-ack
+Content-Type: application/json
+
+{"session_id":"a1b2c3d4-e5f6-7890-abcd-ef1234567890","streams":[{"id":"s1","content_type":"audio/pcm;rate=16000;channels=1;bits=16","type":"input","purpose":"user-voice","offset_type":"time","resume_offset":2048},{"id":"s2","content_type":"audio/opus","type":"output","purpose":"assistant-voice","offset_type":"message","resume_offset":12},{"id":"s3","content_type":"application/json","type":"duplex","purpose":"events","offset_type":"message","resume_offset":3}]}

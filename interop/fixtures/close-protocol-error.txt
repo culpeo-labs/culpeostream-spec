@@ -1,0 +1,4 @@
+Frame-Type: culpeo.close
+Content-Type: application/json
+
+{"code":"protocol-error","message":"Offset 2176 does not match expected next offset 2048"}

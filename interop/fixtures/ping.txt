@@ -1,0 +1,4 @@
+Frame-Type: culpeo.ping
+Content-Type: application/json
+
+{"seq":1,"timestamp":1748908800000}

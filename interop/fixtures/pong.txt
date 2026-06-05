@@ -1,0 +1,4 @@
+Frame-Type: culpeo.pong
+Content-Type: application/json
+
+{"seq":1,"timestamp":1748908800000,"server_timestamp":1748908800012}

@@ -1,0 +1,4 @@
+Frame-Type: culpeo.event
+Content-Type: application/json
+
+{"event":"transcript.partial","stream_id":"s1","data":{"text":"Hello world","confidence":0.95}}
